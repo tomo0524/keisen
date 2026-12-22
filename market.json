@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-21T16:17:44Z",
+ "updated": "2026-12-22T02:50:55Z",
  "items": {
   "n225": {
-   "v": 60482.35,
-   "d": "2026-12-18",
-   "p": 57564.61
+   "v": 61438.76,
+   "d": "2026-12-21",
+   "p": 58683.56
   },
   "spx": {
-   "v": 6974.08,
-   "d": "2026-12-16",
-   "p": 7258.07
+   "v": 7301.33,
+   "d": "2026-12-18",
+   "p": 7066.17
   },
   "ndx": {
-   "v": 24420.18,
-   "d": "2026-12-17",
-   "p": 23334.34
+   "v": 24888.18,
+   "d": "2026-12-18",
+   "p": 23587.96
   },
   "vix": {
-   "v": 23.77,
-   "d": "2026-12-16",
-   "p": 20.73
+   "v": 17.39,
+   "d": "2026-12-18",
+   "p": 23.25
   },
   "us10y": {
-   "v": 4.9,
-   "d": "2026-12-16",
-   "p": 4.92
+   "v": 4.98,
+   "d": "2026-12-18",
+   "p": 4.88
   },
   "fed": {
    "v": 4.25,
-   "d": "2026-12-18",
+   "d": "2026-12-21",
    "p": 4.25
   },
   "wti": {
@@ -37,14 +37,14 @@
    "p": 84.21
   },
   "usdjpy": {
-   "v": 161.33,
-   "d": "2026-12-11",
-   "p": 160.55
+   "v": 161.67,
+   "d": "2026-12-18",
+   "p": 161.33
   },
   "jp10y": {
-   "v": 2.733,
-   "d": "2026-12-18",
-   "p": 2.586
+   "v": 2.744,
+   "d": "2026-12-21",
+   "p": 2.591
   },
   "uscpi": {
    "v": 3.7,
@@ -57,16 +57,5 @@
    "p": 4.1
   }
  },
- "errors": [
-  "n225: HTTPError: HTTP Error 403: Forbidden",
-  "spx: HTTPError: HTTP Error 403: Forbidden",
-  "ndx: HTTPError: HTTP Error 403: Forbidden",
-  "vix: HTTPError: HTTP Error 403: Forbidden",
-  "us10y: HTTPError: HTTP Error 403: Forbidden",
-  "fed: HTTPError: HTTP Error 403: Forbidden",
-  "wti: HTTPError: HTTP Error 403: Forbidden",
-  "usdjpy: HTTPError: HTTP Error 403: Forbidden",
-  "uscpi: HTTPError: HTTP Error 403: Forbidden",
-  "unemp: HTTPError: HTTP Error 403: Forbidden"
- ]
+ "errors": []
 }
